@@ -1,0 +1,6 @@
+
+# Models & data
+*.pt
+*.safetensors
+models/
+data/
