@@ -1,6 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# 환경 변수
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.vscode/
 
 # Models & data
+# 폴더는 레포 루트만 제외, app/models 같은 코드 폴더까지 무시되는 것 방지
 *.pt
+*.pth
+*.bin
+*.ckpt
+*.onnx
 *.safetensors
-models/
-data/
+/models/
+/data/
