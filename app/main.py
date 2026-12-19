@@ -1,6 +1,7 @@
 from fastapi import FastAPI
 
-app = FastAPI()
+app = FastAPI(title="detection-engine")
+
 
 @app.get("/health")
 def health():
