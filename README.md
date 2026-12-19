@@ -52,9 +52,9 @@ ruff check .
 ruff format .
 ```
 
-- CI(build)는 `ruff check .`와 `pytest`를 검사합니다. 둘 다 통과해야 PR을 머지할 수 있습니다.
+- CI(build)는 `ruff check .`, `ruff format --check .`, `pytest`를 검사합니다. 모두 통과해야 PR을 머지할 수 있습니다.
 - `ruff check . --fix`는 import 순서 같은 것을 자동으로 고칩니다.
-- `ruff format .`은 코드 모양을 정리합니다. CI에서 검사하지는 않지만 커밋 전에 실행해 주세요.
+- `ruff format .`은 띄어쓰기, 따옴표, 줄바꿈 같은 코드 모양을 정리합니다. 커밋 전에 실행해 주세요. CI가 포맷 검사에서 실패하면 이 명령을 실행하고 다시 커밋하면 됩니다.
 
 ## 폴더 구조
 
